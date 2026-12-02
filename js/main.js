@@ -142,7 +142,7 @@ map.on('load', async () => {
     type: 'vector',
     url: `pmtiles://${archiveUrl}`,
     promoteId: 'h3_index',
-    attribution: '<a href="https://fikadigital.org/saipoc">Fika</a>',
+    attribution: '<a href="https://bridges2prosperity.org/">b2p</a>',
   });
 
   map.addLayer({
